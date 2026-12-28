@@ -1,0 +1,8 @@
+{
+  "name": "perfume-wholesale-china",
+  "private": true,
+  "description": "perfumewholesalechina.com static site — edit content in Pages CMS (app.pagescms.org)",
+  "scripts": {
+    "build": "node build.js"
+  }
+}

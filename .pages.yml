@@ -1,0 +1,376 @@
+# Pages CMS 配置（app.pagescms.org）
+media:
+  input: images/v4
+  output: /images/v4
+
+content:
+  - name: site
+    label: 网站内容
+    type: file
+    path: content/site.json
+    fields:
+      - name: seo
+        label: SEO（搜索引擎显示）
+        type: object
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+        fields:
+          - name: title
+            label: 网页标题 title
+            type: string
+          - name: description
+            label: 网页描述 description
+            type: text
+          - name: keywords
+            label: 关键词 keywords
+            type: text
+
+      - name: topbar
+        label: 顶部横幅文字
+        type: string
+
+      - name: hero
+        label: 首屏 Hero
+        type: object
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+        fields:
+          - name: eyebrow
+            label: 小标题
+            type: string
+          - name: title
+            label: 大标题（可含 em 等 HTML）
+            type: text
+          - name: lead
+            label: 首屏介绍段落
+            type: text
+          - name: image
+            label: 首屏主图
+            type: image
+          - name: imageAlt
+            label: 主图 alt 文字
+            type: string
+          - name: miniImage
+            label: 首屏小图
+            type: image
+          - name: miniAlt
+            label: 小图 alt 文字
+            type: string
+          - name: ribbonSmall
+            label: 角标小字
+            type: string
+          - name: ribbonTitle
+            label: 角标标题
+            type: string
+          - name: ribbonSub
+            label: 角标副文
+            type: string
+          - name: primaryBtn
+            label: 主按钮文字
+            type: string
+          - name: sampleBtn
+            label: 次按钮文字（样品）
+            type: string
+          - name: bestsellersBtn
+            label: 按钮文字（看热卖）
+            type: string
+          - name: points
+            label: 三个卖点（可含 b / amp 等 HTML）
+            type: string
+            list: true
+
+      - name: brands
+        label: 品牌条
+        type: object
+        collapsible:
+          collapsed: true
+          summary: '{fields.label}'
+        fields:
+          - name: label
+            label: 品牌条小标题
+            type: string
+          - name: items
+            label: 品牌列表
+            type: string
+            list: true
+
+      - name: stats
+        label: 数字统计条（4 项）
+        type: object
+        list: true
+        fields:
+          - name: value
+            label: 数字 / 大字
+            type: string
+          - name: label
+            label: 说明
+            type: string
+
+      - name: headings
+        label: 各板块标题与副标题
+        type: object
+        collapsible:
+          collapsed: true
+          summary: '点开修改各板块标题'
+        fields:
+          - name: categories
+            label: 产品分类板块
+            type: object
+            collapsible: true
+            fields:
+              - name: eyebrow
+                label: 小标题
+                type: string
+              - name: title
+                label: 主标题
+                type: string
+              - name: sub
+                label: 副标题 / 介绍
+                type: text
+          - name: bestsellers
+            label: 热卖板块
+            type: object
+            collapsible: true
+            fields:
+              - name: eyebrow
+                label: 小标题
+                type: string
+              - name: title
+                label: 主标题
+                type: string
+              - name: sub
+                label: 副标题 / 介绍
+                type: text
+          - name: quality
+            label: 品质板块
+            type: object
+            collapsible: true
+            fields:
+              - name: eyebrow
+                label: 小标题
+                type: string
+              - name: title
+                label: 主标题
+                type: string
+              - name: sub
+                label: 副标题 / 介绍
+                type: text
+          - name: wholesale
+            label: 批发条款板块
+            type: object
+            collapsible: true
+            fields:
+              - name: eyebrow
+                label: 小标题
+                type: string
+              - name: title
+                label: 主标题
+                type: string
+              - name: sub
+                label: 副标题 / 介绍
+                type: text
+          - name: how
+            label: 订购流程板块
+            type: object
+            collapsible: true
+            fields:
+              - name: eyebrow
+                label: 小标题
+                type: string
+              - name: title
+                label: 主标题
+                type: string
+              - name: sub
+                label: 副标题 / 介绍
+                type: text
+          - name: samples
+            label: 样品板块
+            type: object
+            collapsible: true
+            fields:
+              - name: eyebrow
+                label: 小标题
+                type: string
+              - name: title
+                label: 主标题
+                type: string
+              - name: sub
+                label: 副标题 / 介绍
+                type: text
+          - name: privatelabel
+            label: 贴牌板块
+            type: object
+            collapsible: true
+            fields:
+              - name: eyebrow
+                label: 小标题
+                type: string
+              - name: title
+                label: 主标题
+                type: string
+              - name: sub
+                label: 副标题 / 介绍
+                type: text
+          - name: shipping
+            label: 运费与到手价板块
+            type: object
+            collapsible: true
+            fields:
+              - name: eyebrow
+                label: 小标题
+                type: string
+              - name: title
+                label: 主标题
+                type: string
+              - name: sub
+                label: 副标题 / 介绍
+                type: text
+          - name: about
+            label: 关于我们板块
+            type: object
+            collapsible: true
+            fields:
+              - name: eyebrow
+                label: 小标题
+                type: string
+              - name: title
+                label: 主标题
+                type: string
+              - name: text
+                label: 介绍段落
+                type: text
+
+      - name: categories
+        label: 产品分类卡片（6 个）
+        type: object
+        list: true
+        fields:
+          - name: count
+            label: 角标（如 25% line）
+            type: string
+          - name: image
+            label: 卡片图片
+            type: image
+          - name: alt
+            label: 图片 alt 文字
+            type: string
+          - name: title
+            label: 分类名称
+            type: string
+          - name: text
+            label: 描述
+            type: text
+          - name: tags
+            label: 标签
+            type: object
+            list: true
+            fields:
+              - name: class
+                label: 颜色样式（留空 / " gold" / " sage"）
+                type: string
+              - name: text
+                label: 标签文字
+                type: string
+
+      - name: bestsellers
+        label: 热卖产品（16 个）
+        type: object
+        list: true
+        fields:
+          - name: badge
+            label: 角标（可留空，如 Best seller）
+            type: string
+          - name: image
+            label: 产品图
+            type: image
+          - name: alt
+            label: 图片 alt 文字
+            type: string
+          - name: house
+            label: 品牌名（卡片上方小字）
+            type: string
+          - name: name
+            label: 产品名称
+            type: string
+          - name: kind
+            label: 分类说明（如 Designer · Men's · 100ml）
+            type: string
+          - name: moq
+            label: 起订量（如 48 pcs）
+            type: string
+
+      - name: faq
+        label: 常见问题 FAQ
+        type: object
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+        fields:
+          - name: eyebrow
+            label: 小标题
+            type: string
+          - name: title
+            label: 板块标题
+            type: string
+          - name: items
+            label: 问答列表
+            type: object
+            list: true
+            fields:
+              - name: q
+                label: 问题
+                type: string
+              - name: a
+                label: 回答（可含 b 等 HTML）
+                type: text
+
+      - name: contact
+        label: 联系方式
+        type: object
+        collapsible:
+          collapsed: true
+          summary: '{fields.title}'
+        fields:
+          - name: eyebrow
+            label: 小标题
+            type: string
+          - name: title
+            label: 标题
+            type: string
+          - name: sub
+            label: 介绍文字
+            type: text
+          - name: whatsapp
+            label: WhatsApp 号码（纯数字，含国家码）
+            type: string
+          - name: whatsappDisplay
+            label: WhatsApp 显示号码
+            type: string
+          - name: email
+            label: 邮箱
+            type: string
+          - name: location
+            label: 所在地
+            type: string
+          - name: hours
+            label: 营业时间
+            type: string
+
+      - name: footer
+        label: 页脚
+        type: object
+        collapsible:
+          collapsed: true
+          summary: '页脚版权与声明'
+        fields:
+          - name: copyright
+            label: 版权方名称
+            type: string
+          - name: tagline
+            label: 页脚一句话
+            type: string
+          - name: note
+            label: 页脚声明（品牌/商标说明）
+            type: text
