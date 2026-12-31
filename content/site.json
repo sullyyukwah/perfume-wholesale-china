@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Perfume Wholesaler &amp; Private Label Supplier in China — Designer, Arabian &amp; Mini Perfume Wholesale",
-    "description": "Factory-direct perfume wholesale and low-MOQ private label from Guangzhou: authentic designer perfumes, inspired-by styles, Arabian oud, 5–10ml mini Q perfumes, 2ml card perfumes, 12ml vials and sprays. Sample packs before bulk, 48 bottles per style.",
+    "description": "Factory-direct perfume wholesale and low-MOQ private label from Guangzhou: authentic designer perfumes, inspired-by styles, Arabian oud, 5–10ml mini Q perfumes, 2ml card perfumes, 15ml vials and sprays. Sample packs before bulk, 48 bottles per style.",
     "keywords": "perfume wholesaler china, perfume wholesale, wholesale perfume supplier, private label perfume, low moq perfume, perfume samples, designer perfume bulk, inspired by perfume, Arabian perfume wholesale, oud perfume wholesale, mini perfume wholesale, 2ml perfume card, 12ml perfume vial, perfume factory direct, perfume distributor"
   },
   "topbar": "🌍 Worldwide shipping · Wholesale price from 48 bottles per style · Mix any styles in one order · Reply within 24h",
@@ -9,9 +9,9 @@
     "eyebrow": "Factory-Direct Perfume Wholesale · Export Worldwide",
     "title": "Wholesale Perfumes for Resellers — <em>Designer, Arabian &amp; Mini</em>",
     "lead": "We supply authentic designer perfumes, inspired-by styles, Arabian oud perfumes, mini Q perfumes (5–10ml), 2ml card perfumes, 12ml vials and perfume sprays at factory-direct wholesale prices — built for boutiques, online sellers and distributors around the world. Low-MOQ private label is available with stock bottles and your own label or box.",
-    "image": "images/v4/hero-main.jpg",
+    "image": "/images/v4/hero-main.jpg",
     "imageAlt": "Gucci Flora Gorgeous Gardenia eau de parfum bottle — wholesale designer perfume supplier",
-    "miniImage": "images/v4/hero-mini.jpg",
+    "miniImage": "/images/v4/hero-mini.jpg",
     "miniAlt": "Chanel Coco Mademoiselle eau de parfum intense bottle",
     "ribbonSmall": "TOP LINE",
     "ribbonTitle": "25% concentration",
@@ -56,11 +56,11 @@
   },
   "stats": [
     {
-      "value": "107+",
+      "value": "107+styles 6-8 hours",
       "label": "18% concentration styles"
     },
     {
-      "value": "12–24h",
+      "value": "12–24 hours ",
       "label": "longevity on the 25% line"
     },
     {
@@ -122,13 +122,12 @@
   "categories": [
     {
       "count": "25% line",
-      "image": "images/v4/category-designer.jpg",
-      "alt": "Chanel N°5 eau de toilette bottle — designer brand perfumes wholesale",
+      "image": "/images/v4/微信图片_20261231013207_1513_4.jpg",
+      "alt": "Designer brand perfumes wholesale",
       "title": "Designer &amp; Brand Perfumes",
       "text": "International designer-style eaux de parfum with 25% fragrance concentration and 12–24 hours longevity — our flagship line for resale.",
       "tags": [
         {
-          "class": "",
           "text": "25% concentration"
         },
         {
@@ -139,13 +138,12 @@
     },
     {
       "count": "Top demand",
-      "image": "https://images.unsplash.com/photo-1705936119725-f893c63ce939?auto=format&amp;fit=crop&amp;w=800&amp;q=80",
+      "image": "/images/v4/Man-Cologne-Spicy-Luxury-Arabic-Original-Cologne-Wholesale-Club-Denuit-with-Fast-Us-Stock-Delivery.avif",
       "alt": "Arabian perfume bottle on cloth — oud and amber wholesale",
       "title": "Arabian Perfumes",
       "text": "Rich oud, amber, musk and bakhoor-inspired fragrances in demand across the Middle East, North Africa and Europe.",
       "tags": [
         {
-          "class": "",
           "text": "Oud &amp; Amber"
         },
         {
@@ -156,13 +154,12 @@
     },
     {
       "count": "5–10ml",
-      "image": "images/v4/category-mini.jpg",
-      "alt": "Gucci Flora miniature perfume set — mini Q perfume wholesale",
-      "title": "Mini Q Perfumes · 5–10ml",
+      "image": "/images/v4/m66622462373_1.avif",
+      "alt": "Mini Q perfume wholesale",
+      "title": "Mini Q Perfumes · 5–10ml Top Quality",
       "text": "Travel-size and pocket-size mini perfumes — the best sellers for market stalls, gift shops and online bundles.",
       "tags": [
         {
-          "class": "",
           "text": "5ml · 10ml"
         },
         {
@@ -173,13 +170,12 @@
     },
     {
       "count": "2ml",
-      "image": "https://images.unsplash.com/photo-1594125311687-3b1b3eafa9f4?auto=format&amp;fit=crop&amp;w=800&amp;q=80",
+      "image": "/images/v4/Wholesale-2ml-Crimp-Glass-Vials-Perfume-Sample-Paper-Card-with-Mini-Fragrance-Tester-Bottle.avif",
       "alt": "Clear glass perfume sample bottle — 2ml card perfumes wholesale",
       "title": "2ml Card Perfumes",
       "text": "Card-mounted 2ml samples — perfect for subscription boxes, free gifts with purchase, events and promotions.",
       "tags": [
         {
-          "class": "",
           "text": "2ml"
         },
         {
@@ -189,15 +185,14 @@
       ]
     },
     {
-      "count": "12ml",
-      "image": "images/v4/category-vial.jpg",
-      "alt": "Loewe travel perfume vial set — 12ml vial perfumes wholesale",
-      "title": "12ml Vial Perfumes",
+      "count": "15ml",
+      "image": "/images/v4/s-l400.jpg",
+      "alt": "Valentino Donna BORN IN ROMA INTENSE — 15ml vial perfumes wholesale",
+      "title": "15ml Vial Perfumes",
       "text": "Travel spray vials, easy to ship and easy to sell — a favourite for online stores and duty-free style displays.",
       "tags": [
         {
-          "class": "",
-          "text": "12ml"
+          "text": "15ml"
         },
         {
           "class": " gold",
@@ -207,13 +202,12 @@
     },
     {
       "count": "Mists",
-      "image": "https://images.unsplash.com/photo-1784902538196-c7d914e3ecce?auto=format&amp;fit=crop&amp;w=800&amp;q=80",
+      "image": "/images/v4/s-l960.webp",
       "alt": "Three colorful body mist spray bottles on white surface",
       "title": "Perfume Sprays &amp; Mists",
       "text": "Light body mists and perfume sprays for volume sales — ideal add-on items that lift the average order value.",
       "tags": [
         {
-          "class": "",
           "text": "Body mist"
         },
         {
@@ -225,8 +219,7 @@
   ],
   "bestsellers": [
     {
-      "badge": "",
-      "image": "images/v4/bleu-de-chanel-edp.jpg",
+      "image": "/images/v4/蔚蓝.webp",
       "alt": "Chanel Bleu de Chanel eau de parfum bottle, 100ml",
       "house": "Chanel",
       "name": "Bleu de Chanel Eau de Parfum",
@@ -235,7 +228,7 @@
     },
     {
       "badge": "Best seller",
-      "image": "images/v4/chanel-no5-edt.jpg",
+      "image": "/images/v4/s-l960 (1).webp",
       "alt": "Chanel N°5 Eau de Toilette bottle, 50ml",
       "house": "Chanel",
       "name": "N°5 Eau de Toilette",
@@ -244,7 +237,7 @@
     },
     {
       "badge": "Best seller",
-      "image": "images/v4/dior-sauvage-edp.jpg",
+      "image": "/images/v4/dior-sauvage-edp.jpg",
       "alt": "Dior Sauvage Eau de Parfum bottle, 100ml",
       "house": "Dior",
       "name": "Sauvage Eau de Parfum",
@@ -252,8 +245,7 @@
       "moq": "48 pcs"
     },
     {
-      "badge": "",
-      "image": "images/v4/jadore-edp.jpg",
+      "image": "/images/v4/800x.jpg",
       "alt": "Dior J'adore Eau de Parfum bottle, 100ml",
       "house": "Dior",
       "name": "J'adore Eau de Parfum",
@@ -261,8 +253,7 @@
       "moq": "48 pcs"
     },
     {
-      "badge": "",
-      "image": "images/v4/miss-dior-blooming-bouquet.jpg",
+      "image": "/images/v4/61C8C721-B618-4334-AB6E-B04A63EA1003.avif",
       "alt": "Miss Dior Blooming Bouquet eau de toilette bottle",
       "house": "Dior",
       "name": "Miss Dior Blooming Bouquet",
@@ -270,8 +261,7 @@
       "moq": "48 pcs"
     },
     {
-      "badge": "",
-      "image": "images/v4/tom-ford-oud-wood.jpg",
+      "image": "/images/v4/tom-ford-oud-wood.jpg",
       "alt": "Tom Ford Oud Wood eau de parfum bottle, 50ml",
       "house": "Tom Ford",
       "name": "Oud Wood Eau de Parfum",
@@ -279,8 +269,7 @@
       "moq": "48 pcs"
     },
     {
-      "badge": "",
-      "image": "images/v4/le-labo-the-noir-29.jpg",
+      "image": "/images/v4/le-labo-the-noir-29.jpg",
       "alt": "Le Labo Thé Noir 29 eau de parfum bottle, 100ml",
       "house": "Le Labo",
       "name": "Thé Noir 29 Eau de Parfum",
@@ -288,35 +277,7 @@
       "moq": "48 pcs"
     },
     {
-      "badge": "",
-      "image": "images/v4/diptyque-do-son.jpg",
-      "alt": "Diptyque Do Son eau de toilette bottle, 100ml",
-      "house": "Diptyque",
-      "name": "Do Son Eau de Toilette",
-      "kind": "Designer · Women's · 100ml",
-      "moq": "48 pcs"
-    },
-    {
-      "badge": "",
-      "image": "images/v4/diptyque-tam-dao.jpg",
-      "alt": "Diptyque Tam Dao eau de toilette bottle, 100ml",
-      "house": "Diptyque",
-      "name": "Tam Dao Eau de Toilette",
-      "kind": "Designer · Unisex · 100ml",
-      "moq": "48 pcs"
-    },
-    {
-      "badge": "",
-      "image": "images/v4/un-jardin-sur-le-nil.jpg",
-      "alt": "Hermès Un Jardin sur le Nil eau de toilette bottle, 100ml",
-      "house": "Hermès",
-      "name": "Un Jardin sur le Nil Eau de Toilette",
-      "kind": "Designer · Unisex · 100ml",
-      "moq": "48 pcs"
-    },
-    {
-      "badge": "",
-      "image": "images/v4/guerlain-aqua-allegoria-rosa-rossa.jpg",
+      "image": "/images/v4/guerlain-aqua-allegoria-rosa-rossa.jpg",
       "alt": "Guerlain Aqua Allegoria Forte Rosa Rossa eau de parfum bottle, 75ml",
       "house": "Guerlain",
       "name": "Aqua Allegoria Forte Rosa Rossa",
@@ -324,8 +285,7 @@
       "moq": "48 pcs"
     },
     {
-      "badge": "",
-      "image": "images/v4/issey-miyake-eau-magnolia.jpg",
+      "image": "/images/v4/issey-miyake-eau-magnolia.jpg",
       "alt": "Issey Miyake L'Eau d'Issey Eau & Magnolia eau de toilette intense bottle, 100ml",
       "house": "Issey Miyake",
       "name": "L'Eau d'Issey Eau & Magnolia",
@@ -333,8 +293,7 @@
       "moq": "48 pcs"
     },
     {
-      "badge": "",
-      "image": "images/v4/etat-libre-hermann.jpg",
+      "image": "/images/v4/etat-libre-hermann.jpg",
       "alt": "Etat Libre d’Orange Hermann eau de parfum bottle, 100ml",
       "house": "Etat Libre d’Orange",
       "name": "Hermann Eau de Parfum",
@@ -342,8 +301,7 @@
       "moq": "48 pcs"
     },
     {
-      "badge": "",
-      "image": "images/v4/burberry-london.jpg",
+      "image": "/images/v4/burberry-london.jpg",
       "alt": "Burberry London eau de parfum bottle, 100ml",
       "house": "Burberry",
       "name": "London Eau de Parfum",
@@ -352,7 +310,7 @@
     },
     {
       "badge": "Best seller",
-      "image": "images/v4/versace-eros.jpg",
+      "image": "/images/v4/versace-eros.jpg",
       "alt": "Versace Eros Parfum bottle, 100ml",
       "house": "Versace",
       "name": "Eros Parfum",
@@ -361,7 +319,7 @@
     },
     {
       "badge": "Mini set",
-      "image": "images/v4/bvlgari-pour-homme-mini-set.jpg",
+      "image": "/images/v4/bvlgari-pour-homme-mini-set.jpg",
       "alt": "Bvlgari Pour Homme miniature set, five 5ml bottles",
       "house": "Bvlgari",
       "name": "Pour Homme Miniature Set",
